@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "0.2.68-lostera-fps-fix",
-  "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/latest/LosteraMU.apk",
-  "changeLog": "• LOST ERA MOBILE - FPS Performance Fix\n• Improved frame rate stability\n• Optimized game performance\n• Smooth gameplay experience"
+  "versionCode": 80,
+  "versionName": "0.2.69-lostera-update-test",
+  "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/v0.2.69/LosteraMU.apk",
+  "changeLog": "• LOST ERA MOBILE - Update Test\n• Testing auto-update system\n• New version available\n• Please update to continue"
 }
