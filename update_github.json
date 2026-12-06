@@ -1,6 +1,6 @@
 {
   "versionCode": 80,
   "versionName": "0.2.69-lostera-update-test",
-  "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/v0.2.69/LosteraMU.apk",
+  "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/V0.2.69/LosteraMU.apk",
   "changeLog": "• LOST ERA MOBILE - Update Test\n• Testing auto-update system\n• New version available\n• Please update to continue"
 }
