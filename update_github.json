@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
+  "versionCode": 81,
   "versionName": "0.2.69-lostera-update-test",
   "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/V0.2.69/LosteraMU.apk",
-  "changeLog": "• LOST ERA MOBILE - Update Test\n• Testing auto-update system\n• New version available\n• Please update to continue"
+  "changeLog": "• LOST ERA MU MOBILE - Major Update\n• New Dark Grey Interface\n• Revamped Chat System\n• Improved POST, SPOST and Whisper\n• New Flag System\n• Improved Ranking General\n• Event Time and Invasion Time\n• Draggable Interface Windows\n• Improved Safe Zone Controls\n• Improved Auto Potion Indicator\n• Custom Jewel Rendering Improvements\n• Various Bug Fixes\n• Please update to continue"
 }
