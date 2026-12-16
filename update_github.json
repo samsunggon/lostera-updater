@@ -1,6 +1,6 @@
 {
-  "versionCode": 83,
+  "versionCode": 84,
   "versionName": "0.2.69-lostera-update-test",
   "updateUrl": "https://github.com/samsunggon/lostera-updater/releases/download/V0.2.69/LosteraMU.apk",
-  "changeLog": "• LOST ERA MU MOBILE - Update 83\n• Added Power Saver below the Rank button\n• Normal, Eco and AFK Saver modes\n• Auto AFK timer: 30, 60 or 120 seconds\n• Background AFK farming support while MU Helper is running\n• AFK screen retained when returning to the game\n• AFK status screen with HP, MP, EXP, Zen, battery and timer\n• Adjusted Lucky Wheel item previews and tooltip layout\n• Added event timer tap protection\n• Adjusted Charge Strike animation and cooldown handling\n• Adjusted Phoenix Shot projectile visuals and movement handling\n• Please update to continue"
+  "changeLog": "• LOST ERA MU MOBILE - Update 84\n• Corrected Summoner DSA values and Pink Option display\n• Fixed potion detection in the backpack and Auto Potion beside MU Helper\n• Fixed Phoenix Shot activation and Dark Side damage\n• Fixed Nova charging for up to 5 seconds\n• Adjusted Ice Arrow repeat casting to match the PC client\n• Removed the persistent Crywolf Rank display\n• Removed the yellow player death explosion effect to reduce lag\n• Fixed self-buffs while using Force Attack or Select Attack\n• Improved movement controls and FPS while inventory is open\n• Added long-press replacement for occupied skill slots\n• Fixed party panel hiding and overlapping controls\n• Moved buff icons below Lostera Events\n• Fixed /pkclear and /clearinv getting stuck on Waiting for server\n• Simplified item controls with direct click and drag, removing Unequip and Move choices\n• Please update to continue"
 }
